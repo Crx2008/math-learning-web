@@ -19,4 +19,7 @@ python -m http.server 8000 --bind 127.0.0.1
 
 启动后访问 [微积分](http://127.0.0.1:8000/calculus/) 或 [线性代数](http://127.0.0.1:8000/linear-algebra/)。
 
+公开访问链接： [微积分](https://crx.ink/calculus)    [线性代数](https://crx.ink/linear-algebra/)
+
+
 网页、样式、脚本和公式所需字体都在相应的课程目录里，微积分使用的 KaTeX 也随课程分发。 [KaTeX 许可证](calculus/katex/LICENSE)
