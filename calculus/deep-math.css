@@ -1,0 +1,12 @@
+/* Offline mathematics for chapter guides. */
+.deep-formula{font-family:inherit;line-height:1.7;overflow:visible;min-width:0}
+.deep-math-row{max-width:100%;overflow-x:auto;overflow-y:hidden;padding:.45rem 0;scrollbar-width:thin}
+.deep-math-row .katex-display{margin:.25rem 0;min-width:max-content}
+.deep-math-row math[display="block"]{margin:.25rem 0;min-width:max-content;font-size:1.12em}
+.deep-inline-math{display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle;font-size:1em;white-space:nowrap;scrollbar-width:thin;padding:2px 0}
+.deep-inline-math .katex{font-size:1.06em}
+.deep-inline-math math{font-size:1.12em}
+.deep-formula small{border-top:1px solid #d5e1ec;margin-top:.8rem;padding-top:.75rem;text-align:left}
+.deep-block,.deep-example,.deep-proof{min-width:0}
+@media(max-width:650px){.deep-formula{padding:14px 12px;font-size:17px}.deep-math-row{padding:.55rem 0}.deep-formula small{font-size:13px}.deep-inline-math .katex,.deep-inline-math math{font-size:1em}}
+@media print{.deep-math-row{overflow:visible}.deep-formula{break-inside:avoid}}
